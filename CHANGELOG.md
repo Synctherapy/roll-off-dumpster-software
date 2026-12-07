@@ -7,7 +7,7 @@ All notable product updates, dispatch enhancements, and booking engine improveme
 ## [v2.4.0] — October 2026: Multi-Truck Growth Fleet & Contractor Net-30 Workflows
 ### Added
 - **1 to 25+ Truck Visual Dispatch Scaling:** Expanded the [**Visual Drag-and-Drop Dispatch Board**](https://rolloffdumpstersoftware.com/features/dispatch-board) for mid-size regional C&D and residential roll-off fleets managing 50 to 350+ serialized containers across multiple yard locations.
-- **Commercial Contractor Net-30 & Offline Payment Logging ($29/mo Starter & $149/mo Growth):** Dispatch manual phone orders and repeat roofing/construction contractors with $0-fee cash, check, and invoice payment tracking. See [**RollOS Pricing**](https://rolloffdumpstersoftware.com/pricing).
+- **Commercial Contractor Net-30 & Offline Payment Logging ($29/mo Starter & $99/mo Growth):** Dispatch manual phone orders and repeat roofing/construction contractors with $0-fee cash, check, and invoice payment tracking. See [**RollOS Pricing**](https://rolloffdumpstersoftware.com/pricing).
 - **1-Click "Absorb Fee" Checkout Toggle:** Haulers on the $0/month Free Plan can now toggle whether the flat $12 online reservation lock fee is paid by the renter at checkout or absorbed into the base container price.
 
 ---
