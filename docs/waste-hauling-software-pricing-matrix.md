@@ -14,7 +14,7 @@ Haulers can run custom fleet sizing scenarios using the interactive [**Roll-Off 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[RollOS ($0/mo Free Tier)](https://rolloffdumpstersoftware.com/pricing)** | **$0** | **$0/mo** ($12 renter checkout fee) | **$0** | **$0** | [**RollOS Overview**](https://rolloffdumpstersoftware.com/features) |
 | **[RollOS ($29/mo Starter Tier)](https://rolloffdumpstersoftware.com/pricing)** | **$0** | **$29/mo** (Flat) | **$348** | **$1,044** | [**RollOS Pricing**](https://rolloffdumpstersoftware.com/pricing) |
-| **[RollOS ($149/mo Growth Tier)](https://rolloffdumpstersoftware.com/pricing)** | **$0** | **$149/mo** (Flat) | **$1,788** | **$5,364** | [**RollOS vs. Legacy ERPs**](https://rolloffdumpstersoftware.com/vs) |
+| **[RollOS ($99/mo Growth Tier)](https://rolloffdumpstersoftware.com/pricing)** | **$0** | **$99/mo** (Flat) | **$1,188* | **$3,564* | [**RollOS vs. Legacy ERPs**](https://rolloffdumpstersoftware.com/vs) |
 | **Docket** (`yourdocket.com`) | ~$1,500 | ~$399/mo ($299 + 2 extra trucks) | ~$6,288 | ~$15,864 | [**RollOS vs. Docket**](https://rolloffdumpstersoftware.com/vs/docket) |
 | **iCans** (`icans.ai` Plus w/ SMS) | $0 | $159/mo | $1,908 | $5,724 | [**RollOS vs. iCans**](https://rolloffdumpstersoftware.com/vs/icans) |
 | **Bin Boss** (`binboss.co` + Website) | $0 | $139/mo ($99 + $40 site) | $1,668 | $5,004 | [**RollOS vs. Bin Boss**](https://rolloffdumpstersoftware.com/vs/bin-boss) |
