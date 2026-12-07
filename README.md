@@ -55,7 +55,7 @@
 | Specification | **[RollOS](https://rolloffdumpstersoftware.com/)** | **Docket** | **ServiceCore** | **DRS** | **iCans** |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Supported Fleet Scale** | **1 to 25+ Trucks** | 3 to 50+ Trucks | Portable Restroom / Septic + Roll-Off | 1 to 20 Trucks | 1 to 15 Trucks |
-| **Base Software Subscription** | **$0/mo Free** · **$29/mo Starter** · **$149/mo Growth** | ~$299/mo + $50/truck | ~$349/mo per truck | $195–$280/mo | $99/mo ($159/mo w/ SMS) |
+| **Base Software Subscription** | **$0/mo Free** · **$29/mo Starter** · **$99/mo Growth** | ~$299/mo + $50/truck | ~$349/mo per truck | $195–$280/mo | $99/mo ($159/mo w/ SMS) |
 | **Implementation / Setup Fee** | **$0 (Self-Serve in 3 Mins)** | ~$1,500 | ~$1,200 | ~$500 | $0 |
 | **Online Checkout Engine** | **Included on All Plans** ([Online Booking](https://rolloffdumpstersoftware.com/features/online-booking)) | Tier-Gated | Add-On Module | Legacy Cart | Included |
 | **Driver Dispatch Interface** | **Browser SMS Magic Links** ([Driver Routes](https://rolloffdumpstersoftware.com/features/driver-routes)) | Native App Required | Native App Required | Native App Required | Native App Required |
